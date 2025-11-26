@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+<Document>
+    <name>0701060618.kml</name>
+    <open>1</open>
+    <Style id="for_block_styling">
+      <LineStyle>
+        <color>ff0000ff</color>
+        <width>2</width>
+      </LineStyle>
+      <PolyStyle>
+        <fill>0</fill>
+      </PolyStyle>
+    </Style>
+    <Style id="for_sub_block_styling">
+      <LineStyle>
+        <color>ff0000ff</color>
+        <width>2</width>
+      </LineStyle>
+      <PolyStyle>
+        <fill>0</fill>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="sty_for_block_styling">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#for_block_styling</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#for_block_styling</styleUrl>
+      </Pair>
+    </StyleMap>
+    <StyleMap id="sty_for_sub_block_styling">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#for_sub_block_styling</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#for_sub_block_styling</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Folder>
+      <name>0701060618.kml</name>
+      <Placemark>
+        <name>0701060618.kml</name>
+        <styleUrl>#sty_for_block_styling</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+-77.13016638868535,-11.827540686695352,0.0000
+-77.1293534401875,-11.828483165631619,0.0000
+-77.12889279256618,-11.829019928847028,0.0000
+-77.1293598239138,-11.829420241430721,0.0000
+-77.12955462015876,-11.829587209640678,0.0000
+-77.12867889458013,-11.830586332914482,0.0000
+-77.12845548994484,-11.830856709806424,0.0000
+-77.12815191133912,-11.831224117759993,0.0000
+-77.12868292221157,-11.831673268944188,0.0000
+-77.12896812333994,-11.831915969512256,0.0000
+-77.12906723709264,-11.831799770266096,0.0000
+-77.1303876099824,-11.830283623023671,0.0000
+-77.13088351027405,-11.829714194595146,0.0000
+-77.13097596713087,-11.829608028973608,0.0000
+-77.1316675359853,-11.828818576527478,0.0000
+-77.13076956042664,-11.828042955458436,0.0000
+-77.13016638868535,-11.827540686695352,0.0000
+</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>
